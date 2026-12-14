@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Sejal</title>
+    <link rel="shortcut icon" type="image/ico" href="favicon.ico">
+   
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/51fec65d97.js" crossorigin="anonymous"></script>
+  </head>
+  <body>
+  	<div id="preloader"></div>
+  	<div class="scrollTop" onclick="scrollToTop();"></div>
+  	<div id="header">
+  		<div class="container">
+  				<nav>
+  					<img src= "images/logo_sej3.jpg" class= "logo">
+  					<ul id= "sidemenu">
+  						<li><a href="#header">Home</a><li>
+  						<li><a href="#about">About</a><li>
+  						<li><a href="#services">Services</a><li>
+  						<li><a href="#portfolio">Portfolio</a><li>
+  						<li><a href="#contact">Contact</a><li>
+  						<i class="fa-solid fa-xmark" onclick="closemenu()"></i>
+  					</ul>
+  					<i class="fa-solid fa-bars" onclick="openmenu()"></i>
+  					
+  				</nav>
+  			    <div class="header-text">
+  			    	<p><span class="auto-type"></span></p>
+  			    	<h1>Hi, I'm <span>Sej</span><br>from Delhi</h1>
+  			    </div>
+  		</div>
+  	</div>
+  	<!-- -------------about-------------- -->	
+  		<div id= "about">
+  			<div class= "container">
+  				<div class="row">
+  					<div class="about-col-1">
+  						<img src="images/background.jpg">
+  					</div>
+  					<div class="about-col-2">
+  						<h1 class="sub-title">About Me</h1>
+  						<p> I'm a would-be data analyst....or a pilot?..or probably just a cat. I love cats,they my spirit animal.My mum doesnt let me keep one but i hope to be a cat mum someday. I also identify as pringles at times but i love waffles. i like to live my life on the edge, jumping off heights(doesnt bode well for a pilot ik) and solving math problems. i love travelling and get jelly when i see others do, but rn im bound by the same math problems.i also love reading but its lonely out here with no one as avid a reader as i am. oh and did i tell i love cats?</p>
+  						<div class="tab-titles">
+  							<p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+  							<p class="tab-links" onclick="opentab('experience')">Experience</p>
+  							<p class="tab-links" onclick="opentab('education')">Education</p>
+                        </div>
+                        <div class="tab-contents active-tab" id="skills">
+                        	<ul>
+                        		<li><span>Caffeine</span><br>Professional caffeine user</li>
+                        		<li><span>Spotify</span><br>Beat my hours if you can</li>
+                        		<li><span>Jumping off heights</span><br>Jumped off 100m successfully, more to come</li>
+                        		<li><span>Studying for hours at a time</span><br>The least important skill</li>
+                        	</ul>	
+                        </div>
+                        <div class="tab-contents" id="experience">
+                        	<ul>
+                        		<li><span>20__-20__</span><br>Top secret</li>
+                        		<li><span>202_-2026</span><br>Top secret, contact for a reveal</li>
+                        		
+                        	</ul>	
+                        </div>
+                        <div class="tab-contents" id="education">
+                        	<ul>
+                        		
+                        		<li><br>Meh, doesnt matter</li>
+                        		
+                        	</ul>	
+                        </div>
+  					</div>	
+  				</div>
+  			</div>
+  		</div>
+  	<!-- -----------------------------services----------------------- -->
+  	<div id="services">
+  		<div class="container">
+  			<h1 class="sub-title">My Services</h1>
+  			<div class="services-list">
+  				<div>
+  					<i class="fa-solid fa-magnifying-glass-chart"></i>
+  					<h2>Data analyst</h2>
+  					<p>Analyse data and stuff ofc</p>
+  					
+  				</div>
+  				<div>
+  					<i class="fa-brands fa-avianex"></i>
+  					<h2>Pilot</h2>
+  					<p>My pledge is that i'll be pilot..and help everyone...pilot</p>
+  					
+  				</div>
+  				<div>
+  					<i class="fa-solid fa-paw"></i>
+  					<h2>Cat</h2>
+  					<p>I can purr</p>
+  					
+  				</div>
+  			</div>
+        </div>
+  	</div>
+
+  	<!-- -----------------------------------portfolio--------------------- -->
+  	<div id="portfolio">
+  		<div class= "container">
+  			<h1 class="sub-title">My hobbies</h1>
+  			<div class= "work-list">
+  				<div class= "work">
+  					<img src="images/Cat.jpg">
+  					<div class="layer">
+  						<h3>Cats</h3>
+  						<p>looove petting cats..and dogs and my two budgies</p>
+  					</div>
+  				</div>
+  				<div class= "work">
+  					<img src="images/pinksky.jpg">
+  					<div class="layer">
+  						<h3>Reading</h3>
+  						<p>I read everything,from Hunger games to twisted gut-wrenching pieces of literature 
+							<br>(Ps: love taking pictures of the sky) </br></p>
+  					</div>
+  				</div>
+  				<div class= "work">
+  					<img src="images/rangoli.png">
+  					<div class="layer">
+  						<h3>Wut more do you want?</h3>
+  						<p> im a busy person,not much rest for the wicked</p>
+  					</div>
+  				</div>
+  			</div>
+  			<a href="SeeMore.html" class="btn">See more</a>
+  		</div>
+  	</div>
+<!-- -------------------------------------contact------------------------- -->
+<div id="contact">
+		
+	<div class="container">
+		<h3><q><i>Whether you are seeking life advice(im really good at this one y'know) or professional chit-chat, just hit me up.</i></q></h3><br>
+		<div class="row">
+			<div class="contact-left">
+					<!--<h1 class="sub-title">Contact Me</h1>-->
+				
+				
+				<p><i class="fa-solid fa-envelope"></i> pringles@gmail.com</p>
+				<p><i class="fa-solid fa-phone"></i> 01234567676767</p>
+				<div class="social-icons">
+					<a href=""><i class="fa-brands fa-discord"></i></a>
+				
+				</div>
+				
+			</div>
+			<div class="contact-right">
+				<form name="submit-to-google-sheet">
+					<input type="text" name="Name" placeholder="Your Name" required>
+					<input type="email" name="Email" placeholder="Your Email" required>
+					<textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+					<button type="submit" class="btn btn2">Submit</button>
+				</form>
+				<span id="msg"></span>
+ 			</div>   
+		</div>   
+ 	</div> 
+ 	<div class="copyright">
+ 		<p><i class="fa-solid fa-cat fa-2xl" style="color: rgb(209, 59, 46);"></i> 
+		   <svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="32"
+  height="32"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#d13b2e"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+ 
+>
+  <path d="M17 16c.74 -2.286 2.778 -3.762 5 -3c-.173 -2.595 .13 -5.314 -2 -7.5c-1.708 2.648 -3.358 2.557 -5 2.5v-4l-3 2l-3 -2v4c-1.642 .057 -3.292 .148 -5 -2.5c-2.13 2.186 -1.827 4.905 -2 7.5c2.222 -.762 4.26 .714 5 3c2.593 0 3.889 .952 5 4c1.111 -3.048 2.407 -4 5 -4" />
+  <path d="M9 8a3 3 0 0 0 6 0" />
+</svg> </p>
+
+ 	</div>  
+</div>
+  	<script>
+  		var tablinks = document.getElementsByClassName("tab-links");
+  		var tabcontents = document.getElementsByClassName("tab-contents");
+
+  		function opentab(tabname){
+  			for(tablink of tablinks){
+  				tablink.classList.remove("active-link");
+  			}
+  			for(tabcontent of tabcontents){
+  				tabcontent.classList.remove("active-tab")
+  			}
+  			event.currentTarget.classList.add("active-link");
+  			document.getElementById(tabname).classList.add("active-tab");
+  		}
+  		
+  	</script>
+  	<script type="text/javascript">
+  		var sidemeu = document.getElementById("sidemenu");
+
+  		function openmenu(){
+  			sidemeu.style.right = "0"
+  		}
+  		function closemenu(){
+  			sidemeu.style.right = "-200px";
+  		}
+  	</script>
+		<script>
+  const scriptURL = 'https://script.google.com/macros/s/AKfycbyuTy5eBapjklyepQ12LGpeWOjVpomU1X-KlVZIboUO0Omb6M7VXOGdMHqqzWweQiMuEg/exec'
+  const form = document.forms['submit-to-google-sheet']
+  const msg = document.getElementById("msg")
+
+  form.addEventListener('submit', e => {
+    e.preventDefault()
+    fetch(scriptURL, { method: 'POST', body: new FormData(form)})
+      .then(response => {
+      		msg.innerHTML="Sent successfully"
+      		setTimeout(function(){
+           msg.innerHTML = ""
+         },5000)
+      		form.reset()
+      		})
+      .catch(error => console.error('Error!', error.message))
+ 			 })
+		</script>
+		<script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+		<script>
+			var typed = new Typed(".auto-type", {
+				strings: ["Data analyst", "Pilot", "A cat"],
+				typeSpeed: 100,
+				backSpeed: 150,
+				loop: true
+			})
+		</script>
+
+    
+    <script type="text/javascript">
+    	window.addEventListener('scroll', function(){
+        var scroll = document.querySelector('.scrollTop');
+        scroll.classList.toggle("active", window.scrollY > 500)
+    	})
+
+    	function scrollToTop(){
+    		window.scrollTo({
+    			top: 0
+    		})
+    	}
+
+    		
+    	
+    </script>
+
+    <script>
+    	
+    	var loader = document.getElementById("preloader");
+    	
+    		window.addEventListener("load", function(){
+    			loader.style.display = "none";
+    		})
+
+    </script>
+		
+  </body>
+</html>
